@@ -1,0 +1,17 @@
+format = 4
+id = "github.com/Trenvyx/CristmasChests"
+version = "1.0.0"
+
+[info]
+name = "CristmasChests"
+description = "Applies Christmas present textures to chests from 24 to 26 December."
+tags = ["visual", "christmas"]
+logo = "https://raw.githubusercontent.com/Trenvyx/CristmasChests/main/assets/icon.png"
+
+[[variants.""]]
+side = "client"
+platform = "android-arm64"
+
+[[variants."".assets]]
+type = "mcmod"
+urls = ["https://{{id}}/releases/download/v{{version}}/CristmasChests.mcmod"]

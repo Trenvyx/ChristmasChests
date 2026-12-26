@@ -1,0 +1,12 @@
+{
+  "type": "preload-native",
+  "name": "CristmasChests",
+  "author": "Trenvyx",
+  "description": "Applies Christmas present textures to chests from 24 to 26 December.",
+  "version": "1.0.0",
+  "minecraft_versions": ["1.26.70.3", "1.26.71.1"],
+  "entry": "libcristmaschests.so",
+  "icon": "icon.png",
+  "overwrite_files": ["icon.png"],
+  "overwrite_folders": []
+}

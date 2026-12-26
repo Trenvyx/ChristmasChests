@@ -1,0 +1,18 @@
+[package]
+name = "cristmaschests"
+version = "1.0.0"
+edition = "2021"
+
+[dependencies]
+libc = "0.2"
+png = "0.17"
+plt-rs = "0.4.0"
+region = "3.0.2"
+
+[lib]
+crate-type = ["cdylib"]
+
+[profile.release]
+panic = "abort"
+opt-level = "s"
+strip = true
