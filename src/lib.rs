@@ -1,4 +1,4 @@
-//! CristmasChests: Java's Christmas chests on Bedrock, December 24 to 26.
+//! ChristmasChests: Java's Christmas chests on Bedrock, December 24 to 26.
 mod chest;
 mod hooks;
 mod patch;
@@ -6,7 +6,7 @@ mod patch;
 use std::{io::Write, thread, time::Duration};
 
 pub fn log(msg: &str) {
-    let path = "/storage/emulated/0/Android/media/org.levimc.launcher/cristmaschests.log";
+    let path = "/storage/emulated/0/Android/media/org.levimc.launcher/christmaschests.log";
     if let Ok(mut f) = std::fs::OpenOptions::new().create(true).append(true).open(path) {
         let _ = writeln!(f, "{msg}");
     }
